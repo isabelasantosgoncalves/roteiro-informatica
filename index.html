@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Roteiro de Informática</title>
+  <meta name="description" content="Roteiro de computação por ciclos e tópicos: o que estudar hoje, registro de sessões, revisões e progresso.">
+  <meta name="theme-color" content="#0A1024">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon-64.png?v=1" sizes="64x64" type="image/png">
+  <link rel="icon" href="icons/favicon-32.png?v=1" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <script>try{var t=localStorage.getItem("roteiro-info-tema");if(t&&t!=="noite")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+
+<div class="app">
+  <header class="topbar">
+    <button class="icon-btn" data-act="menu" aria-label="Abrir menu">≡</button>
+    <span class="topbrand"><span class="prompt">&gt;_</span> roteiro</span>
+    <span class="mono toppct" id="topPct">0%</span>
+  </header>
+
+  <aside class="side" id="side" aria-label="Menu">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">&gt;_</div>
+      <div>
+        <div class="brand-name">roteiro<span class="cursor">_</span></div>
+        <div class="brand-sub">informática · por ciclos</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav" aria-label="Seções"></nav>
+    <div class="side-sec">ciclos</div>
+    <div id="sideCiclos"></div>
+    <div class="side-foot">
+      <div class="temas" id="temas"></div>
+      <button class="tool" data-act="backup" title="Baixa um arquivo com roteiro e progresso">↓ backup</button>
+      <button class="tool" data-act="restore" title="Carrega um backup feito antes">↑ restaurar</button>
+      <button class="tool" data-act="reset">⟲ zerar</button>
+      <button class="tool install" id="installBtn" data-act="install" hidden>+ instalar app</button>
+      <div class="ask" id="resetAsk" hidden><span>Apagar progresso e edições do roteiro?</span><button class="tool danger" data-act="resetYes">sim, zerar</button><button class="tool" data-act="resetNo">cancelar</button></div>
+      <input type="file" id="file" accept="application/json,.json" hidden>
+    </div>
+  </aside>
+  <div class="scrim" data-act="menu"></div>
+
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="seed.js?v=2"></script>
+<script src="app.js?v=2"></script>
+</body>
+</html>
