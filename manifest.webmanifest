@@ -3,7 +3,7 @@
   "short_name": "Informática",
   "description": "Roteiro de computação por ciclos e tópicos: o que estudar hoje, revisões e progresso.",
   "lang": "pt-BR",
-  "id": "./",
+  "id": "/roteiro-informatica/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
