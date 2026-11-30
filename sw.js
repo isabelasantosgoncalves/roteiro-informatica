@@ -1,4 +1,4 @@
-const CACHE = 'informatica-v4';
+const CACHE = 'informatica-v5';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'seed.js', 'manifest.webmanifest',
   'icons/favicon-32.png', 'icons/favicon-64.png', 'icons/apple-touch-icon.png', 'icons/app-192.png', 'icons/app-512.png'];
 
