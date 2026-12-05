@@ -1,6 +1,21 @@
 # Roteiro de Informática
 
-App que diz **o que estudar hoje** num roteiro de computação dividido em **ciclos** (em vez de semanas) e **tópicos** (em vez de dias). Cada tópico tem uma estimativa de dias, não um prazo: o roteiro avança quando o tópico é marcado como concluído.
+App que diz **o que estudar hoje** num roteiro de computação dividido em **fases** e **assuntos**. Cada tópico tem uma estimativa de dias, não um prazo: o roteiro avança quando o tópico é marcado como concluído.
+
+## Roteiro (foco profissional)
+
+Curto prazo: suporte técnico / help desk / Jovem Aprendiz. Médio prazo: dev full stack júnior com Python.
+
+- Fase 0 · Base geral (≈1 semana)
+- Fase 1 · Fundamentos de suporte técnico (≈3 semanas, prioridade) → marco: candidaturas para suporte / Jovem Aprendiz
+- Fase 2 · Desenvolvimento com IA e design (≈4 semanas) → marco: repositórios públicos + LinkedIn
+- Fase 3 · Fundamentos de dev (≈4 semanas)
+- Fase 4 · Back-end Python (≈6 semanas)
+- Fase 5 · Front-end (≈5 semanas)
+- Fase 6 · Deploy e IA em produto (≈3 semanas) → marco: candidaturas para dev júnior
+- Manutenção contínua: Java básico e leitura técnica em inglês, em paralelo
+
+Cada assunto tem tema, objetivo e prática curta/longa. O mini-projeto de cada fase é um assunto avaliado (com nota) e, quando concluído, fecha a fase.
 
 ## Como funciona
 
